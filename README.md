@@ -2,9 +2,6 @@
 
 <h3 align="center">Aprendiz en Análisis y Desarrollo de Software · SENA</h3>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Eliasgg18/portafolio/main/foto-perfil.jpg" width="170" alt="Foto de Samuel Elias Garcia Cifuentes">
-</p>
 
 <p align="center">
   <a href="https://eliasgg18.github.io/portafolio/"><b>Ver mi portafolio</b></a>
