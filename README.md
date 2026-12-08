@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola, soy Samuel Elias!</h1>
+<h1 align="center">Hola, soy Elias Garcia</h1>
 
 <h3 align="center">Aprendiz en Análisis y Desarrollo de Software · SENA</h3>
 
