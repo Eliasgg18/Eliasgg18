@@ -7,7 +7,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/samuel-elias-garcia-cifuentes-52916b416/"><b>LinkedIn</b></a>
   &nbsp;·&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=eliasgc40@gmail.com&amp;su=Contacto%20desde%20tu%20perfil%20de%20GitHub"><b>Escribirme por Gmail</b></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=eliasgc40@gmail.com&amp;su=Contacto%20desde%20tu%20perfil%20de%20GitHub"></a>
 </p>
 
 ---
