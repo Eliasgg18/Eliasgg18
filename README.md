@@ -1,14 +1,13 @@
-<h1 align="center">Hola, soy Elias Garcia</h1>
+<h1 align="center">¡Hola, soy Samuel Elias!</h1>
 
 <h3 align="center">Aprendiz en Análisis y Desarrollo de Software · SENA</h3>
-
 
 <p align="center">
   <a href="https://eliasgg18.github.io/portafolio/"><b>Ver mi portafolio</b></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/samuel-elias-garcia-cifuentes-52916b416/"><b>LinkedIn</b></a>
   &nbsp;·&nbsp;
-  <a href="mailto:eliasgc40@gmail.com"><b>Correo</b></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=eliasgc40@gmail.com&amp;su=Contacto%20desde%20tu%20perfil%20de%20GitHub"><b>Escribirme por Gmail</b></a>
 </p>
 
 ---
@@ -39,5 +38,5 @@ Conocimientos a nivel básico, en constante práctica.
 
 - Portafolio: [eliasgg18.github.io/portafolio](https://eliasgg18.github.io/portafolio/)
 - LinkedIn: [samuel-elias-garcia-cifuentes](https://www.linkedin.com/in/samuel-elias-garcia-cifuentes-52916b416/)
-- Correo: [eliasgc40@gmail.com](mailto:eliasgc40@gmail.com)
+- Correo: eliasgc40@gmail.com (https://mail.google.com/mail/?view=cm&fs=1&to=eliasgc40@gmail.com&su=Contacto%20desde%20tu%20perfil%20de%20GitHub))
 - WhatsApp: [+57 300 587 2082](https://wa.me/573005872082)
